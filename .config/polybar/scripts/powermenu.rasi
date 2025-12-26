@@ -1,0 +1,78 @@
+/** Powermenu Mesh/Grid Configuration **/
+
+configuration {
+    show-icons: false; /* Для powermenu іконки зазвичай не потрібні, якщо вони в тексті */
+    font: "Iosevka 16"; /* Збільшений шрифт для всього меню */
+}
+
+/* Кольори Everblush */
+* {
+    bg-col:          #141b1e;
+    bg-col-light:    #232a2d;
+    border-col:      #232a2d;
+    selected-col:    #232a2d;
+    blue:            #67b0e8;
+    fg-col:          #dadada;
+    fg-col2:         #e57474;
+    grey:            #b3b9b8;
+}
+
+window {
+    width: 502px;
+    height: 330px;
+    border: 3px;
+    border-color: @border-col;
+    background-color: @bg-col;
+    border-radius: 24px;
+}
+
+mainbox {
+    background-color: @bg-col;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    children: [ prompt ];
+    background-color: @bg-col;
+    padding: 15px;
+}
+
+prompt {
+    background-color: @blue;
+    padding: 8px 15px;
+    text-color: @bg-col;
+    border-radius: 5px;
+    margin: 0px;
+    horizontal-align: 0.5;
+}
+
+listview {
+    background-color: @bg-col;
+    columns: 3; /* Кількість колонок у сітці */
+    lines: 2;   /* Кількість рядків */
+    spacing: 15px;
+    padding: 10px 20px 20px 20px;
+    layout: vertical;
+    fixed-columns: true;
+}
+
+element {
+    padding: 30px 10px; /* Робимо плитки великими */
+    background-color: @bg-col-light;
+    text-color: @fg-col;
+    border-radius: 24px;
+    cursor: pointer;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    font: "Iosevka Bold 18"; /* Ще більший шрифт для самих пунктів */
+    horizontal-align: 0.5; /* Центрування тексту в плитці */
+    vertical-align: 0.5;
+}
+
+element selected {
+    background-color: @blue; /* Виділена плитка буде синьою */
+    text-color: @bg-col;
+}

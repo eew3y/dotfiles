@@ -1,0 +1,22 @@
+[0780f7e7-4d84-4d97-bf7d-0c14e1565bef]
+Description=Параметри програми для google-chrome
+desktops=97aed088-bf01-4298-ad0e-84a6a19be645
+desktopsrule=3
+wmclass=chrome google-chrome
+wmclasscomplete=true
+wmclassmatch=1
+
+[General]
+count=2
+rules=0780f7e7-4d84-4d97-bf7d-0c14e1565bef,fc331f9c-84a4-4766-9883-a7bef1696e2a
+
+[fc331f9c-84a4-4766-9883-a7bef1696e2a]
+Description=Параметри програми для kitty
+desktops=07d2a43e-3d12-4e39-a3ff-8055bf737f87
+desktopsrule=3
+maximizehoriz=true
+maximizehorizrule=3
+maximizevert=true
+maximizevertrule=3
+wmclass=kitty
+wmclassmatch=1
