@@ -55,6 +55,9 @@ pidof -q xdg-desktop-por || /usr/lib/xdg-desktop-portal-gtk &
 
 pgrep -x greenclip > /dev/null || greenclip daemon > /dev/null &
 
+# FIX for noise sound in old monitor
+pgrep -x ffplay > /dev/null || ffplay -f lavfi -i "anullsrc=r=44100:cl=stereo" -nodisp > /dev/null 2>&1 &
+
 # Apps
 # pidof -q alacritty || alacritty &
 pidof -q chrome || google-chrome-stable &

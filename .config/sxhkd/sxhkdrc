@@ -1,8 +1,8 @@
 # terminal emulator
 super + Return
-  wezterm
+  kitty
 super + shift + Return
-  wezterm
+  kitty
 
 super + space;o
 	obsidian
