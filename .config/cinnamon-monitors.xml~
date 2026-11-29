@@ -1,0 +1,23 @@
+<monitors version="2">
+  <configuration>
+    <logicalmonitor>
+      <x>0</x>
+      <y>0</y>
+      <scale>1</scale>
+      <primary>yes</primary>
+      <monitor>
+        <monitorspec>
+          <connector>VGA-0</connector>
+          <vendor>ACI</vendor>
+          <product>VW202</product>
+          <serial>77LB044761</serial>
+        </monitorspec>
+        <mode>
+          <width>1600</width>
+          <height>1200</height>
+          <rate>60</rate>
+        </mode>
+      </monitor>
+    </logicalmonitor>
+  </configuration>
+</monitors>

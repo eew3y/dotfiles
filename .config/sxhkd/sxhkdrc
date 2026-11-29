@@ -13,8 +13,8 @@ super + r
 super + space;w
 	~/.config/scripts/warp-menu/warp-menu.sh
 
-super + space;m
-  java -jar /home/iweye/.minecraft/TLauncher.jar
+super + space;p
+  ~/.local/share/PrismLauncher/PrismLauncher-Linux-x86_64_1.AppImage
 
 # close and kill
 super + {_,shift + }BackSpace

@@ -1,7 +1,8 @@
 #!/bin/sh
 
+xrandr --output DVI-I-1 --mode 1680x1050 --rate 60
 # Set cursor skin
-xrdb -merge ~/.Xresources 
+xrdb -merge ~/.Xresources
 # Cursor fix
 xsetroot -cursor_name left_ptr &
 
@@ -52,11 +53,11 @@ pidof -q xdg-desktop-por || /usr/lib/xdg-desktop-portal-gtk &
 # For GUI root acess
 /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
 
-pgrep -x greenclip > /dev/null || greenclip daemon > /dev/null &
+pgrep -x greenclip >/dev/null || greenclip daemon >/dev/null &
 
 # FIX for noise sound in old monitor
-pgrep -x ffplay > /dev/null || ffplay -f lavfi -i "anullsrc=r=44100:cl=stereo" -nodisp > /dev/null 2>&1 &
+pgrep -x ffplay >/dev/null || ffplay -f lavfi -i "anullsrc=r=44100:cl=stereo" -nodisp >/dev/null 2>&1 &
 
 # Apps
 # pidof -q alacritty || alacritty &
-pidof -q chrome || google-chrome-stable &
+# pidof -q chrome || google-chrome-stable &

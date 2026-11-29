@@ -1,3 +1,1 @@
-xrdb -merge ~/.Xresources &
-sxhkd &
-exec bspwm
+bspwm &> ~/.bspwm.log

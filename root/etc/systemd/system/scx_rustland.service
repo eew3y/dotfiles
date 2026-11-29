@@ -1,0 +1,11 @@
+[Unit]
+Description=Rustland BPF Scheduler
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/scx_rustland
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

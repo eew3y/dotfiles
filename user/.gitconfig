@@ -1,2 +1,7 @@
+[userm]
+	email = vyratu@gmail.com
+[user]
+	name = Victor
+	email = vyratu@gmail.com
 [credential]
 	helper = store

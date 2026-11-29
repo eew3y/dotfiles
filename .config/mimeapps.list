@@ -1,5 +1,7 @@
 [Added Associations]
 application/zip=org.kde.ark.desktop;
+text/markdown=kitty-open.desktop;userapp-kitty-UOCGM3.desktop;
+inode/directory=code.desktop;code-oss.desktop;
 
 [Default Applications]
 application/epub+zip=google-chrome.desktop
@@ -50,7 +52,7 @@ inode/directory=lf.desktop
 text/css=nvim.desktop
 text/html=google-chrome.desktop
 text/javascript=nvim.desktop
-text/markdown=nvim.desktop
+text/markdown=userapp-kitty-UOCGM3.desktop
 text/plain=nvim.desktop
 text/x-bash=nvim.desktop
 text/x-c=nvim.desktop

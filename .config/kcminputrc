@@ -1,6 +1,7 @@
 [Keyboard]
-RepeatDelay=150
+RepeatDelay=250
 RepeatRate=30
 
 [Mouse]
+X11LibInputXAccelProfileFlat=true
 cursorTheme=Bibata-Modern-Ice

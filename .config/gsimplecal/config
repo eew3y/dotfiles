@@ -1,0 +1,8 @@
+mainwindow_xoffset = 0
+mainwindow_yoffset = 0
+mainwindow_position = center
+mainwindow_keep_above = 1
+mainwindow_sticky = 1
+mainwindow_skip_taskbar = 1
+mainwindow_resizable = 0
+close_on_unfocus = 1

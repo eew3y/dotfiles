@@ -1,0 +1,7 @@
+[Desktop Entry]
+Exec=/home/user/.config/scripts/background-zero-sound.sh
+Icon=
+Name=background-zero-sound.sh
+Path=
+Terminal=False
+Type=Application

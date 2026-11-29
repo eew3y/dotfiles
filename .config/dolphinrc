@@ -1,0 +1,18 @@
+[CompactMode]
+PreviewSize=32
+
+[General]
+LockPanels=false
+ShowToolTips=true
+Version=202
+ViewPropsTimestamp=2025,9,26,22,4,14.436
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=appimagethumbnail,windowsexethumbnail,kraorathumbnail,ebookthumbnail,audiothumbnail,imagethumbnail,glycin-heif,exrthumbnail,glycin-image-rs,jpegthumbnail,glycin-jxl,jxl,windowsimagethumbnail,glycin-svg,librsvg,svgthumbnail,comicbookthumbnail,opendocumentthumbnail,directorythumbnail,ffmpegthumbnailer,djvuthumbnail,cursorthumbnail,fontthumbnail

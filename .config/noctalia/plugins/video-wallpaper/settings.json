@@ -1,0 +1,28 @@
+{
+  "activeBackend": "qt6-multimedia",
+  "automationMode": "random",
+  "automationTime": 300,
+  "fillMode": "fit",
+  "mpvSocket": "/tmp/mpv-socket",
+  "profile": "default",
+  "volume": 1,
+  "wallpapersFolder": "/home/user/.config/live_wallpapers",
+  "thumbCacheReady": true,
+  "enabled": true,
+  "monitorSpecific": false,
+  "DVI-I-1": {
+    "currentWallpaper": "/home/user/.config/live_wallpapers/6.mp4",
+    "volume": 1,
+    "automation": false,
+    "automationMode": "random",
+    "automationTime": 300,
+    "hardwareAcceleration": false,
+    "profile": "default",
+    "fillMode": "crop",
+    "orientation": 0,
+    "noctaliaWallpaper": "/home/user/.config/wallpapers/3.jpg",
+    "isPlaying": false,
+    "isMuted": false
+  },
+  "automationCustomTime": []
+}

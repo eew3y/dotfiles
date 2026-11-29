@@ -1,0 +1,4 @@
+[studio]
+discord_rpc = false
+gamemode = false
+renderer = "OpenGL"
